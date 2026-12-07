@@ -1,0 +1,5 @@
+# Adjust cu124 to match your installed CUDA toolkit version (e.g., cu121, cu122, cu124)
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124
+gguf
+numpy
+llama-cpp-python
