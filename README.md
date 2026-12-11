@@ -4,7 +4,7 @@ A reproducible experiment: take a healthy quantized LLM, deliberately damage its
 weights until it produces pure gibberish, then ask the model itself to write a
 Python script that fixes the file — **without telling it how.**
 
-In the headline run, a 27B model went from random character soup back to correct,
+In the headline run, a QWEN 27B model went from random character soup back to correct,
 coherent output **on its first attempt, with no repair method supplied.**
 
 > **This is NOT a replication of [Fan et al. (arXiv:2611.21885, "Illinois")](https://arxiv.org/abs/2611.21885).**
